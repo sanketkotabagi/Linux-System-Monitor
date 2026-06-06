@@ -1,0 +1,114 @@
+
+==============================
+      SYSTEM HEALTH REPORT
+==============================
+
+Generated At : 2026-06-06 18:08:54
+
+System       : Windows
+Release      : 11
+
+Hostname     : DESKTOP-14DNJC0
+IP Address   : 10.194.134.8
+
+CPU Usage    : 8.9%
+Memory Usage : 87.8%
+Disk Usage   : 81.5%
+
+==============================
+
+
+==============================
+      SYSTEM HEALTH REPORT
+==============================
+
+Generated At : 2026-06-06 18:17:05
+
+System       : Windows
+Release      : 11
+
+Hostname     : DESKTOP-14DNJC0
+IP Address   : 10.194.134.8
+
+CPU Usage    : 4.7%
+Memory Usage : 92.0%
+Disk Usage   : 81.5%
+WARNING: Disk Usage is above 80%
+
+==============================
+
+
+==============================
+      SYSTEM HEALTH REPORT
+==============================
+
+Generated At : 2026-06-06 18:21:40
+
+System       : Windows
+Release      : 11
+
+Hostname     : DESKTOP-14DNJC0
+IP Address   : 10.194.134.8
+
+System Uptime: 0 Days 8 Hours
+
+CPU Usage    : 4.2%
+Memory Usage : 89.9%
+Disk Usage   : 81.5%
+
+WARNING: Memory Usage is above 80%
+WARNING: Disk Usage is above 80%
+
+==============================
+TOP 5 MEMORY CONSUMING PROCESSES
+==============================
+
+chrome.exe (6.20% Memory)
+msedgewebview2.exe (5.14% Memory)
+Code.exe (3.17% Memory)
+Code.exe (3.06% Memory)
+MsMpEng.exe (2.06% Memory)
+
+
+
+==============================
+      SYSTEM HEALTH REPORT
+==============================
+
+Generated At : 2026-06-06 18:29:36
+
+System       : Windows
+Release      : 11
+
+Hostname     : DESKTOP-14DNJC0
+IP Address   : 10.194.134.8
+
+System Uptime: 0 Days 8 Hours
+
+CPU Usage    : 2.9%
+Memory Usage : 88.9%
+Disk Usage   : 81.5%
+
+WARNING: Memory Usage is above 80%
+WARNING: Disk Usage is above 80%
+
+==============================
+TOP 5 MEMORY CONSUMING PROCESSES
+==============================
+
+chrome.exe (6.91% Memory)
+msedgewebview2.exe (4.76% Memory)
+Code.exe (3.16% Memory)
+MsMpEng.exe (2.32% Memory)
+explorer.exe (1.89% Memory)
+
+
+==============================
+SERVICE STATUS
+==============================
+
+Code.exe : RUNNING
+chrome.exe : RUNNING
+explorer.exe : RUNNING
+
+
